@@ -52,6 +52,18 @@ export const club = {
   },
 };
 
+// ─── ANNONCE (PAGE D'ACCUEIL HORS SAISON) ─────
+
+export const announcement = {
+  eventName: "Trail des Crêtes d'Entrange",
+  thanks: "Les trails 2026 sont terminés. Merci aux coureurs, aux marcheurs, aux bénévoles et aux partenaires !",
+  title: "Rendez-vous en 2027",
+  text: "L'aventure continue : le Trail des Crêtes d'Entrange reviendra en 2027.",
+  followTitle: "Suivez-nous",
+  followText: "Dates, inscriptions et actualités du club : abonnez-vous à nos réseaux pour ne rien manquer.",
+  location: "Entrange, Moselle",
+};
+
 // ─── ÉVÉNEMENT ────────────────────────────────
 
 export const event = {
